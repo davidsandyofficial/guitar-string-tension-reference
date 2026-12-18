@@ -1,0 +1,45 @@
+{
+  "title": "Guitar String Tension & Gauge Reference (Version 1.0.0)",
+  "upload_type": "dataset",
+  "description": "<p>Calculated tension of every string in 11 common 6-string guitar sets (8 electric nickel-wound, 3 acoustic phosphor-bronze) across 10 standard and drop tunings and common scale lengths: 1,800 rows, one per set, string, tuning and scale length.</p><p>Tensions are calculated with the Sandy Music Lab formula: tension (lb) = unit weight (lb/in) x (2 x scale length (in) x frequency (Hz))^2 / 386.4. Unit weights are the published D'Addario unit weights listed in the string tension calculator (copied in unit_weights.csv). Set gauges come from the Sandy Music Lab string gauge chart; tuning notes come from the string gauge finder.</p><p>Columns: instrument, set, set_name, string_number, gauge_in, construction, material, maker_code, unit_weight_lb_per_in, tuning, note, frequency_hz, scale_length_in, scale_label, tension_lb, tension_kg, tension_n.</p><p>String tension calculator: <a href='https://sandymusiclab.com/guitar-string-tension-calculator/'>https://sandymusiclab.com/guitar-string-tension-calculator/</a>. String gauge chart: <a href='https://sandymusiclab.com/guitar-string-gauge-chart/'>https://sandymusiclab.com/guitar-string-gauge-chart/</a>. All free Sandy Music Lab browser tools: <a href='https://sandymusiclab.com/tools/'>https://sandymusiclab.com/tools/</a>.</p>",
+  "creators": [
+    {
+      "name": "Sandy, David",
+      "affiliation": "Sandy Music Lab"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "keywords": [
+    "guitar strings",
+    "string tension",
+    "string gauge",
+    "scale length",
+    "guitar tuning",
+    "drop tuning",
+    "unit weight",
+    "music",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://sandymusiclab.com/guitar-string-tension-calculator/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sandymusiclab.com/guitar-string-gauge-chart/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sandymusiclab.com/tools/string-gauge-finder/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Credit line: \"String tension data: Sandy Music Lab (https://sandymusiclab.com/guitar-string-tension-calculator/), CC BY 4.0\". Calculated estimates from published unit weights; product names and trademarks belong to their respective owners.",
+  "language": "eng"
+}

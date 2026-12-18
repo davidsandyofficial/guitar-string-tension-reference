@@ -1,0 +1,183 @@
+{
+  "profile": "tabular-data-package",
+  "name": "guitar-string-tension-gauge-reference",
+  "title": "Guitar String Tension & Gauge Reference (Version 1.0.0)",
+  "version": "1.0.0",
+  "description": "Calculated tension (lb, kg, N) of every string in 11 common 6-string guitar sets across 10 standard and drop tunings and common scale lengths, 1,800 rows.",
+  "homepage": "https://sandymusiclab.com/guitar-string-tension-calculator/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sandy Music Lab: Guitar String Tension Calculator",
+      "path": "https://sandymusiclab.com/guitar-string-tension-calculator/"
+    },
+    {
+      "title": "Sandy Music Lab: Guitar String Gauge Chart",
+      "path": "https://sandymusiclab.com/guitar-string-gauge-chart/"
+    },
+    {
+      "title": "Sandy Music Lab: String Gauge Finder",
+      "path": "https://sandymusiclab.com/tools/string-gauge-finder/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "David Sandy (Sandy Music Lab)",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:c21594b95914eaa411d30958f03af4bfdaaa9f97bf123657a1cc4570f5452ce8",
+      "bytes": 266572,
+      "schema": {
+        "fields": [
+          {
+            "name": "instrument",
+            "type": "string",
+            "description": "electric or acoustic (steel-string)"
+          },
+          {
+            "name": "set",
+            "type": "string",
+            "description": "Set name by thinnest and thickest gauge, e.g. 10-46"
+          },
+          {
+            "name": "set_name",
+            "type": "string",
+            "description": "Set name as listed on the Sandy Music Lab gauge chart"
+          },
+          {
+            "name": "string_number",
+            "type": "integer",
+            "description": "1 = thinnest string to 6 = thickest string"
+          },
+          {
+            "name": "gauge_in",
+            "type": "number",
+            "description": "String gauge in inches"
+          },
+          {
+            "name": "construction",
+            "type": "string",
+            "description": "plain or wound"
+          },
+          {
+            "name": "material",
+            "type": "string",
+            "description": "Plain steel, Nickel wound or Phosphor bronze"
+          },
+          {
+            "name": "maker_code",
+            "type": "string",
+            "description": "D'Addario single-string code for the gauge and material"
+          },
+          {
+            "name": "unit_weight_lb_per_in",
+            "type": "number",
+            "description": "Published D'Addario unit weight listed by the Sandy Music Lab calculator, lb/in"
+          },
+          {
+            "name": "tuning",
+            "type": "string",
+            "description": "Tuning name (standard or drop)"
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Note and octave the string is tuned to"
+          },
+          {
+            "name": "frequency_hz",
+            "type": "number",
+            "description": "Frequency of the note, Hz (A4 = 440 Hz)"
+          },
+          {
+            "name": "scale_length_in",
+            "type": "number",
+            "description": "Scale length in inches"
+          },
+          {
+            "name": "scale_label",
+            "type": "string",
+            "description": "Scale length with its common description"
+          },
+          {
+            "name": "tension_lb",
+            "type": "number",
+            "description": "Calculated tension, lb"
+          },
+          {
+            "name": "tension_kg",
+            "type": "number",
+            "description": "Calculated tension, kg"
+          },
+          {
+            "name": "tension_n",
+            "type": "number",
+            "description": "Calculated tension, newtons"
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "instrument",
+          "set",
+          "string_number",
+          "tuning",
+          "scale_length_in"
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "unit_weights",
+      "path": "unit_weights.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:6bc4bc3fa54d2488c02421a8d0cfa5551c9f4513cf055587ea44095fc795d4a7",
+      "bytes": 2631,
+      "schema": {
+        "fields": [
+          {
+            "name": "material",
+            "type": "string"
+          },
+          {
+            "name": "gauge_in",
+            "type": "number"
+          },
+          {
+            "name": "maker_code",
+            "type": "string"
+          },
+          {
+            "name": "unit_weight_lb_per_in",
+            "type": "number"
+          },
+          {
+            "name": "dropdown_label",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

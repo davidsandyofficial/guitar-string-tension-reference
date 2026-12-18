@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Guitar String Tension & Gauge Reference"
+version: 1.0.0
+date-released: 2026-12-17
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Sandy
+    given-names: David
+    affiliation: "Sandy Music Lab"
+    website: "https://sandymusiclab.com/"
+url: "https://sandymusiclab.com/guitar-string-tension-calculator/"
+repository-code: "https://github.com/davidsandyofficial/guitar-string-tension-reference"
+keywords:
+  - guitar strings
+  - string tension
+  - string gauge
+  - scale length
+  - guitar tunings
+  - unit weight
+abstract: "Calculated tension (lb, kg, N) of every string in 11 common 6-string guitar sets (8 electric, 3 acoustic) across 10 standard and drop tunings and common scale lengths, 1,800 rows, computed with the Sandy Music Lab string tension formula from published D'Addario unit weights."
+preferred-citation:
+  type: data
+  title: "Guitar String Tension & Gauge Reference"
+  authors:
+    - family-names: Sandy
+      given-names: David
+      affiliation: "Sandy Music Lab"
+  year: 2026
+  version: 1.0.0
+  publisher:
+    name: "Sandy Music Lab"
+  url: "https://sandymusiclab.com/guitar-string-tension-calculator/"
