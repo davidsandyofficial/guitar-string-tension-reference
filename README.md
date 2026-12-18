@@ -1,5 +1,7 @@
 # Guitar String Tension & Gauge Reference (v1.0.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363557.svg)](https://doi.org/10.5281/zenodo.25363557)
+
 Calculated tension of every string in **11 common 6-string guitar sets** (8 electric nickel-wound sets, 3 acoustic phosphor-bronze sets), across **10 standard and drop tunings** and the scale lengths offered by the Sandy Music Lab string tension calculator. **1800 rows**, one per set, string, tuning and scale length.
 
 - String tension calculator (unit weights and formula): https://sandymusiclab.com/guitar-string-tension-calculator/
@@ -40,6 +42,8 @@ Acoustic:
 - 7-string, 8-string, baritone and bass sets: their low strings are heavier than the .056 maximum in the dropdown.
 
 ## Where this dataset is published
+- Zenodo (DOI 10.5281/zenodo.25363557): https://zenodo.org/records/25363557
+- Hugging Face: https://huggingface.co/datasets/davidsandyofficial/guitar-string-tension-reference
 - GitHub (this repository): https://github.com/davidsandyofficial/guitar-string-tension-reference
 - Source page: https://sandymusiclab.com/guitar-string-tension-calculator/
 

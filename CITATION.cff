@@ -5,6 +5,7 @@ version: 1.0.0
 date-released: 2026-12-17
 license: CC-BY-4.0
 type: dataset
+doi: "10.5281/zenodo.25363557"
 authors:
   - family-names: Sandy
     given-names: David
@@ -12,6 +13,16 @@ authors:
     website: "https://sandymusiclab.com/"
 url: "https://sandymusiclab.com/guitar-string-tension-calculator/"
 repository-code: "https://github.com/davidsandyofficial/guitar-string-tension-reference"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25363557"
+    description: "Zenodo DOI for version 1.0.0"
+  - type: url
+    value: "https://zenodo.org/records/25363557"
+    description: "Zenodo record"
+  - type: url
+    value: "https://huggingface.co/datasets/davidsandyofficial/guitar-string-tension-reference"
+    description: "Hugging Face dataset"
 keywords:
   - guitar strings
   - string tension

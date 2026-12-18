@@ -18,9 +18,11 @@ configs:
         path: data.csv
 ---
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25363557.svg)](https://doi.org/10.5281/zenodo.25363557)
+
 # Guitar String Tension & Gauge Reference (v1.0.0)
 
-Load with: `load_dataset("<your-hf-username>/guitar-string-tension-gauge-reference")`
+Load with: `load_dataset("davidsandyofficial/guitar-string-tension-reference")`
 
 Calculated tension of every string in **11 common 6-string guitar sets** (8 electric nickel-wound sets, 3 acoustic phosphor-bronze sets), across **10 standard and drop tunings** and the scale lengths offered by the Sandy Music Lab string tension calculator. **1800 rows**, one per set, string, tuning and scale length.
 
@@ -60,6 +62,12 @@ Acoustic:
 - Electric 8-38 (Extra super light (EXL130)): no published unit weight in the calculator dropdown for .021w (Nickel wound). Left out rather than estimated.
 - Acoustic 10-47 (Extra light (EJ15)): no published unit weight in the calculator dropdown for .023w (Phosphor bronze), .039w (Phosphor bronze). Left out rather than estimated.
 - 7-string, 8-string, baritone and bass sets: their low strings are heavier than the .056 maximum in the dropdown.
+
+## Where this dataset is published
+- Zenodo (DOI 10.5281/zenodo.25363557): https://zenodo.org/records/25363557
+- Hugging Face: https://huggingface.co/datasets/davidsandyofficial/guitar-string-tension-reference
+- GitHub: https://github.com/davidsandyofficial/guitar-string-tension-reference
+- Source page: https://sandymusiclab.com/guitar-string-tension-calculator/
 
 ## Files
 - `data.csv`: the reference table, 1800 data rows, 17 columns.
